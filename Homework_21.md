@@ -11,5 +11,5 @@ https://www.demoblaze.com/index.html
 https://demoqa.com/menu# выбрать Main item2 -> SUB SUB List -> Sub Sub Item 2 - здесь никакого ассерта не получится сделать  
 
 ### Третий тест
-https://www.qa-practice.com/elements/alert/prompt  
-Нажать на кнопку "Click", ввести в алерт какой-то ваш текст, нажать ок, проверить, что текст, который вы ввели появился в секции результата.
+https://testpages.herokuapp.com/styled/alerts/alert-test.html  
+Нажать на кнопку "Show prompt box", ввести в алерт какой-то ваш текст, нажать ок, проверить, что текст, который вы ввели появился под кнопкой.
